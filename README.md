@@ -2,7 +2,7 @@
 
 面向初中英语教师的免安装工作台。老师可以在电脑上导入学校成绩，按题讲评，给每个学生布置不同的订正，再用新题检查掌握情况。
 
-**非官方教学改版，仅限非商业使用。** 青笺基于 [@赛博老爸（cyberdaddyleo）的《教师班主任工作台》](https://github.com/cyberdaddyleo/workstation-teacher) v6.0.0 改编。原作版权所有 (c) 2026 赛博老爸。本仓库由 [lmy18261616326-ops](https://github.com/lmy18261616326-ops) 独立维护和发布，不代表原作者参与、认可或赞助。详见[原作与改动](#原作与改动)和[许可全文](LICENSE)。
+**非官方教学改版，仅限非商业使用。** 青笺基于 [@赛博老爸（cyberdaddyleo）的《教师班主任工作台》](https://github.com/cyberdaddyleo/workstation-teacher) v6.0.0 改编。原作版权所有 (c) 2026 赛博老爸。本仓库由 [Kioupter](https://github.com/Kioupter) 独立维护和发布，不代表原作者参与、认可或赞助。详见[原作与改动](#原作与改动)和[许可全文](LICENSE)。
 
 **[下载 v2.5 完整包（含 PDF 和 Word 手册）](https://github.com/lmy18261616326-ops/qingjian-teacher/releases/download/v2.5/qingjian-teacher-v2.5.zip)**　[查看发布说明和校验值](https://github.com/lmy18261616326-ops/qingjian-teacher/releases/tag/v2.5)
 
