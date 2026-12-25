@@ -1,0 +1,17 @@
+.ca-writing{grid-template-columns:minmax(0,1.35fr) minmax(340px,1fr)}
+.ca-writing summary{cursor:pointer;color:var(--shade);font-weight:550}
+.ca-writing #caWritingScore{color:var(--shade);font-size:14px;font-weight:600}
+#caWritingPage{position:relative;margin-top:14px;border:1px solid var(--line);min-height:60px;color:var(--ink2);background:var(--fill)}
+#caWritingPage:empty{padding:12px}
+#caWritingPage img{display:block;width:100%;cursor:crosshair}
+.ca-pin-tools{margin-top:10px;gap:4px}
+.ca-pin-tools .en-btn{font-size:12px;padding:6px;min-height:28px}
+.ca-pin{position:absolute;transform:translate(-50%,-50%);color:#ae3930;background:white;border:2px solid currentColor;border-radius:20px;font-size:12px;font-weight:700;display:grid;place-items:center;width:21px;height:21px;box-shadow:0 2px 5px #4c080821;pointer-events:none}
+#caNotes{border:0;padding:0;margin:0;min-width:0}
+#caNotes small{display:block;margin-top:6px;line-height:1.6;color:var(--ink2)}
+#caNotes .ta{min-height:62px;font-size:14px;resize:vertical}
+#caNotes .en-row{margin-top:14px}
+#caNotes:disabled{opacity:.72}
+#caRoot [data-chg=caWriter]{max-width:100%}
+@media(max-width:1000px){.ca-writing{grid-template-columns:minmax(0,1fr) minmax(290px,1fr)}}
+@media(max-width:760px){.ca-writing{grid-template-columns:minmax(0,1fr)}}

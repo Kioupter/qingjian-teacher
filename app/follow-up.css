@@ -1,0 +1,91 @@
+/* 沿用英语批改台三套主题。名单使用可换行的行布局，窄屏保留学号与操作。 */
+#enRoot nav.en-tabs{column-gap:clamp(7px,1vw,16px);justify-content:space-between}
+.cb-row,.cb-log,.cb-guide{padding:13px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.cb-row:last-child,.cb-log:last-child{border-bottom:0}
+.cb-row{display:flex;align-items:center;gap:12px}
+.cb-main{flex:1;min-width:0}
+.cb-main .en-small{margin-top:3px}
+.cb-main .en-small b{color:var(--accent)}
+.cb-row .en-number{font-size:15px;min-width:30px;width:30px;min-height:30px;border-radius:8px}
+.cb-actions{gap:4px}
+.cb-actions .sel{margin-right:6px}
+.cb-budget{display:flex;align-items:center;gap:18px;padding:12px 16px;border-radius:10px;background:var(--fade);color:var(--shade);margin:14px 0 3px}
+.cb-budget span{font-size:12px}
+.cb-meter{display:flex;height:9px;flex:1;background:white;border-radius:6px;overflow:hidden}
+.cb-meter i{background:var(--accent);border-right:2px solid var(--fade)}
+.cb-watch{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:5px}
+.cb-watch label,.cb-controls label,.cb-row label,.cb-picks label,.cb-picks input,.cb-watch input,.cb-controls input{cursor:pointer}
+.cb-watch label{padding:9px;border-radius:7px;background:var(--fill);overflow-wrap:anywhere}
+.cb-watch label:has(:checked){background:var(--aqua);color:var(--shade)}
+.cb-watch input,.cb-controls input,.cb-row input[type=checkbox],.cb-picks input{accent-color:var(--brand);vertical-align:middle;width:16px;height:16px}
+.cb-picks{overflow:auto;max-height:50vh;margin-top:12px;scrollbar-gutter:stable}
+.cb-picks .cb-row{padding:11px 6px}
+.cb-picks .cb-row:has(:checked){background:var(--fade)}
+.cb-guide .en-stem{font-weight:450;font-size:15px;max-height:26vh;overflow:auto}
+.cb-guide .en-row{color:var(--shade)}
+#coClock{font-size:20px;font-variant-numeric:tabular-nums}
+.cb-tabs,.di-days{display:flex;gap:3px;padding:4px;background:var(--fill);border-radius:10px;width:fit-content;max-width:100%}
+.cb-tabs{margin:0 auto 0 0;background:#fff;border:1px solid var(--line)}
+.cb-tabs .active,.di-days .active{color:var(--shade);background:var(--aqua);font-weight:700}
+.di-days .active{background:white;box-shadow:0 1px 3px #12372d16}
+.di-days{width:100%}
+.di-days .en-btn{flex:1;padding-inline:6px;flex-wrap:wrap;gap:0 7px}
+.di-days .en-btn span:first-child{font-weight:700}
+.di-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(275px,31%);gap:16px;align-items:start}
+.di-grid aside .primary{width:100%}
+.di-grid .ta{resize:vertical}
+.di-last,.di-tools,.di-group,.di-preview{border-top:1px solid var(--line);padding:12px 0;overflow-wrap:anywhere}
+.di-last{margin-top:18px;padding-bottom:0}
+.di-tools{gap:7px;font-size:13px}
+.di-tools .inp{flex:1;min-width:115px}
+.di-tools .en-btn{padding-inline:5px}
+.di-grid input[type=checkbox]{width:15px;height:15px;vertical-align:middle;accent-color:var(--brand);margin-right:4px}
+.di-grid label:not(.en-field){cursor:pointer}
+.di-group strong{color:#99521c;font-size:16px}
+.di-group b{color:var(--shade);font-size:16px}
+.di-group strong+.en-small{padding:0 7px}
+.di-people{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+.di-people label{font-size:13px;padding:5px 9px;background:var(--fill);border-radius:7px}
+.di-people label:has(:checked){background:var(--aqua);color:var(--shade)}
+.di-people label span{font-size:12px;color:var(--ink2)}
+.di-preview .en-row details{margin-top:0}
+.di-preview .en-field{margin-bottom:2px}
+.di-inputs{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:4px 12px}
+.di-none{text-align:center;padding:25px 15px;border-block:1px solid var(--line);font-size:13px}
+#diList{max-height:53vh;overflow:auto;scrollbar-gutter:stable}
+@media(max-width:1220px){
+ #enRoot .en-tabs .en-btn{gap:4px;font-size:13px}
+}
+@media(max-width:1100px){#enRoot .en-tabs .en-btn svg{display:none}}
+@media(max-width:840px){
+ .di-grid{display:flex;flex-direction:column;gap:0;align-items:stretch}
+ .fx-tools [data-id=dict]{grid-column:1/-1;grid-row:3}
+ .cb-row{flex-wrap:wrap;gap:8px}
+ .cb-actions{flex:1 0 100%}
+ .cb-budget{display:block;padding:10px 12px}
+ .cb-meter{margin-top:8px}
+}
+@media(max-width:720px){
+ #enRoot:has(.cb-tools) .en-banner{min-height:0;margin-bottom:12px}
+ #enRoot:has(.cb-tools) .en-hero{padding:10px 14px}
+ #enRoot:has(.cb-tools) :is(.en-metrics,.en-kicker){display:none}
+ #enRoot:has(.cb-tools) .en-tabs{margin-bottom:12px}
+ #enRoot:has(.cb-tools) .cb-tools{margin-top:12px}
+ .cb-tools{gap:5px}
+ .cb-tools>.en-btn{flex:1}
+ .cb-tabs{width:100%}
+ .cb-tabs .en-btn{flex:1}
+ .di-days .en-btn{font-size:12px;padding:5px 3px;flex-direction:column}
+ .di-days{gap:0}
+ .di-inputs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .di-tools .inp{flex-basis:100%}
+ .di-tools{justify-content:space-between}
+ #diList{max-height:38vh}
+ #enRoot nav.en-tabs{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:4px}
+ #enRoot .en-tabs .en-btn{font-size:12px}
+ .cb-actions .en-btn.link{padding:5px 4px}
+ #enRoot .cb-actions .sel,.en-dialog .cb-row .sel{font-size:12px;padding-left:8px}
+ .cb-watch{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cb-row{font-size:13px}
+ .cb-guide .en-row{font-size:12px}
+}
